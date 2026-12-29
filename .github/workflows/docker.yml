@@ -6,8 +6,8 @@ on:
  pull_request:
   branches:
     - main
- woerkflow_dispatch:
-    
+ workflow_dispatch:
+ 
 permissions:
  contents: read
  packages: write
