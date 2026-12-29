@@ -2,10 +2,12 @@ name: Calculator Docker CI-CD Pipeline
 on:
  push:
   branches:
-   -main
+    - main
  pull_request:
   branches:
-    -main
+    - main
+ woerkflow_dispatch:
+    
 permissions:
  contents: read
  packages: write
