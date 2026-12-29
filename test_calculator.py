@@ -14,7 +14,7 @@ class TestCalculator(unittest.TestCase):
          self.assertEqual(multiply(10, 5), 50)
      
      def test_divide(self):
-         self.assertEqual(divide(10, 5),2)
+         self.assertEqual(divide(10, 5), 2)
      
      def test_divide_by_zero(self):
         with self.assertRaises(ValueError):
