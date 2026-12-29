@@ -13,10 +13,10 @@ jobs:
     steps:
      #step 1: download repository code from github
     - name: checkout source code
-      uses: action/checkout@v7
+      uses: actions/checkout@v7
      #step 2: install python
     - name: set up python
-      uses: action/setup-python@v7
+      uses: actions/setup-python@v7
       with:
        python-version: '3.12'
      #step 3: display python version
