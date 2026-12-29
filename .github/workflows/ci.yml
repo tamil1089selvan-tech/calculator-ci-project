@@ -29,5 +29,5 @@ jobs:
         python -m pip install -r requirement.txt 
      # step 5: run unit tests
     - name: Execute unit tests
-    run: | 
-      python -m unittest -v test_calculator.py               
+      run: | 
+        python -m unittest -v test_calculator.py               
