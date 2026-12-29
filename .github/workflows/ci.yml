@@ -1,0 +1,30 @@
+name: Calculator CI Pipeline
+on:
+ push:
+  branchs:
+   -main
+ pull_request:
+  branches:
+    -main
+jobs:
+   Calculator-test:
+    #Github-hosted ubuntu machine 
+    runs-on: ubuntu-latest
+    steps:
+     #step 1: download repository code from github
+    - name: checkout source code
+      uses: action/checkout@v7
+     #step 2: install python
+    - name: set up python
+      uses: action/setup-python@v7
+      with:
+       python-version: '3.12'
+     #step 3: display python version
+    - name: check python version
+      run: python --version
+     #step 4: install dependencies 
+    - name: install dependencies
+      run: | python -m pip install --upgrade pip pip install -r requirement.txt 
+     # step 5: run unit tests
+    - name: Execute unit tests
+    run: | python -m unittest -v test_calculator.py               
