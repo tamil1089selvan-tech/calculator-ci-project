@@ -1,5 +1,6 @@
 name: Calculator Docker CI-CD Pipeline
 on:
+ workflow_dispatch:
  push:
   branches:
     - main
