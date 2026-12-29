@@ -16,10 +16,10 @@ jobs:
     steps:
     #step 1: checkout source code
      - name: Checkout source code
-       uses: actions/checkout@v7
+       uses: actions/checkout@v4
     #step 2:setup python
      - name: Set up Python
-       uses: actions/setup-python@v7
+       uses: actions/setup-python@v5
        with:
         python-version: '3.12'
     #step 3: install dependencies
